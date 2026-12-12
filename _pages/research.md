@@ -27,14 +27,6 @@ and developing/supporting/using open source software and open access standards.
 
 # Research Projects
 ## Current Research Projects
-- (2025-2026) [Elia Group and Energinet Research Challenge](https://www.mccs.com/en/latest-news/20250602_update-on-elia-group-energinet-research-challenge). 
-  - Proposal selected for funding in Response to Research Question 4b (How can we in Modelica express and design a simplified model representation from a black box model (dll) given an interface and an accepted error tolerance?) 
-  - Project: ''“Clean Room” Re-Engineering of Black Box Models for Power System Simulation using Modelica''
-  - Abstract: This project aims to create a systematic approach to derive simplified simulation models in Modelica that can replace black box models implemented in dynamic link libraries (DLL), ensuring the preservation of essential dynamic behaviors. The goal is to enhance computational efficiency of the simplified models as compared with the DLLs in order to facilitate near-time dynamic simulations, addressing current challenges in system operations. The project will develop a proof-of-concept, a guideline and potential solutions to generate simplified models from black-box DLLs that would aid in performing simulations at the pan-European scale.
-  - New's items from Elia Group & Energinet Research Challenge:
-    * [Mid-Term Meeting Elia Group Research Challenge](https://www.mccs.com/en/latest-news/20251113_mid-term-meeting-elia-group-research-challenge)
-    * [Update on Elia-Group & Energinet Research Challenge - Research together, grow together](https://www.mccs.com/en/latest-news/20250602_update-on-elia-group-energinet-research-challenge)
-    * [Elia Group & Energinet Research Challenge: Accelerating speed from Research to (System) Operations](https://www.mccs.com/en/latest-news/20250101_elia-group-and-energinet-research-challenge)
 
 To be updated, some may be missing...
 
@@ -48,7 +40,16 @@ To be updated, some may be missing...
 
 ## Past Research
 
-### Past Funded Research in the USA
+### Past Funded Research as Faculty at RPI
+
+- (2025-2026) [Elia Group and Energinet Research Challenge](https://www.mccs.com/en/latest-news/20250602_update-on-elia-group-energinet-research-challenge).
+  - Proposal selected for funding in Response to Research Question 4b (How can we in Modelica express and design a simplified model representation from a black box model (dll) given an interface and an accepted error tolerance?)
+  - Project: ‘‘“Clean Room” Re-Engineering of Black Box Models for Power System Simulation using Modelica’’
+  - Abstract: This project aims to create a systematic approach to derive simplified simulation models in Modelica that can replace black box models implemented in dynamic link libraries (DLL), ensuring the preservation of essential dynamic behaviors. The goal is to enhance computational efficiency of the simplified models as compared with the DLLs in order to facilitate near-time dynamic simulations, addressing current challenges in system operations. The project will develop a proof-of-concept, a guideline and potential solutions to generate simplified models from black-box DLLs that would aid in performing simulations at the pan-European scale.
+  - News items from Elia Group & Energinet Research Challenge:
+    * [Mid-Term Meeting Elia Group Research Challenge](https://www.mccs.com/en/latest-news/20251113_mid-term-meeting-elia-group-research-challenge)
+    * [Update on Elia-Group & Energinet Research Challenge - Research together, grow together](https://www.mccs.com/en/latest-news/20250602_update-on-elia-group-energinet-research-challenge)
+    * [Elia Group & Energinet Research Challenge: Accelerating speed from Research to (System) Operations](https://www.mccs.com/en/latest-news/20250101_elia-group-and-energinet-research-challenge)
 
 - (2025-2026) New York Independent System Operator (NYISO) Funded Project: "Dynamic Modeling of Voltage Source Converters for Black Start Capability Analysis".
   - Abstract: To aid the NYISO better determine the potential application of VSC-HVDC “black start” capabilities currently adopted in the field, this project addresses fundamental aspects of VSC-HVDC modeling and simulation. The project will derive and implement the required models to analyze the operation of VSC-HVDC for black start capabilities, both using “conventional” black start control loops as implemented in the field and alternative control configurations.
@@ -120,10 +121,10 @@ To be updated, some may be missing...
   - Funded by [NeuralNet](https://www.cebip.org/neuralnet).
   - Abstract: This project carried out the the design of a first-of-a-kind smart grid platform for multi-tier sensing, communication and data-based monitoring and control applications to facilitate enhanced management of renewable and distributed energy sources at different voltage levels and from disparate generation sources.
 
-### Major Funded Projects in Europe
-Below, I list only the most relevant and large projects that I've carried out in my past career in Europe, in order of relevance; the ones that I liked the most are first.
+### Past Funded Research as Faculty at KTH
+Below, I list only the most relevant and large projects from my time as faculty at KTH, in order of relevance; the ones that I liked the most are first.
 
-Contact me for further information regarding smaller past projects carried out in Europe.
+Contact me for further information regarding smaller past projects from that period.
 
 The Top Three Past Projects:
 - [opencps.eu](https://opencps.eu): Open Cyber-Physical System Model-Driven Certified Development. With tool interoperability, vendor lock-ins and tool life-cycle support as major challenges, this research project focuses on interoperability between the Modelica/Unified Modeling Language (UML)/Functional Mock-up Interface (FMI) standards, improved (co-)simulation execution speed, and verified code generation.
