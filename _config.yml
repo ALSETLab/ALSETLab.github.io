@@ -21,7 +21,7 @@ repository               : "ALSETLab/ALSETLab.github.io"
 # Blank fields hide the corresponding icon/link.
 author:
   # Biographic information
-  avatar           : "rpiseal.svg"
+  avatar           : "alsetlab-logo-transparent.png"
   name             : "ALSETLab"
   pronouns         : # example: "she/her"
   bio              : "Prof. Luigi Vanfretti's research group and lab. working on cyber-physical power system modeling and simulation, stability and control."
