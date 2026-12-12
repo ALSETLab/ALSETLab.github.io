@@ -25,7 +25,9 @@ Requires Ruby (≈3.1+), Bundler, and Node.js.
 
 ```bash
 bundle install
-npm install -g uglify-js   # optional; CI minifies JS during deploy
+npm install -g uglify-js
+# main.min.js is not committed; build it the same way CI does:
+uglifyjs assets/js/plugins/jquery.greedy-navigation.js assets/js/_main.js assets/js/theme.js -c -m -o assets/js/main.min.js
 bundle exec jekyll serve
 ```
 
