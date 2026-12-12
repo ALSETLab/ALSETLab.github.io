@@ -40,7 +40,7 @@ To be updated, some may be missing...
 
 ## Past Research
 
-### Past Funded Research in the USA
+### Past Funded Research as Faculty at RPI
 
 - (2025-2026) [Elia Group and Energinet Research Challenge](https://www.mccs.com/en/latest-news/20250602_update-on-elia-group-energinet-research-challenge).
   - Proposal selected for funding in Response to Research Question 4b (How can we in Modelica express and design a simplified model representation from a black box model (dll) given an interface and an accepted error tolerance?)
@@ -121,10 +121,10 @@ To be updated, some may be missing...
   - Funded by [NeuralNet](https://www.cebip.org/neuralnet).
   - Abstract: This project carried out the the design of a first-of-a-kind smart grid platform for multi-tier sensing, communication and data-based monitoring and control applications to facilitate enhanced management of renewable and distributed energy sources at different voltage levels and from disparate generation sources.
 
-### Major Funded Projects in Europe
-Below, I list only the most relevant and large projects that I've carried out in my past career in Europe, in order of relevance; the ones that I liked the most are first.
+### Past Funded Research as Faculty at KTH
+Below, I list only the most relevant and large projects from my time as faculty at KTH, in order of relevance; the ones that I liked the most are first.
 
-Contact me for further information regarding smaller past projects carried out in Europe.
+Contact me for further information regarding smaller past projects from that period.
 
 The Top Three Past Projects:
 - [opencps.eu](https://opencps.eu): Open Cyber-Physical System Model-Driven Certified Development. With tool interoperability, vendor lock-ins and tool life-cycle support as major challenges, this research project focuses on interoperability between the Modelica/Unified Modeling Language (UML)/Functional Mock-up Interface (FMI) standards, improved (co-)simulation execution speed, and verified code generation.
