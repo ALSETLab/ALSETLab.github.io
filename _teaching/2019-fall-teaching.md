@@ -2,7 +2,7 @@
 title: "ECSE 4961/6961 Modeling and Simulation for Cyber-Physical Systems"
 collection: teaching
 type: "Course"
-permalink: /teaching/2018-fall-teaching
+permalink: /teaching/2019-fall-teaching
 venue: "Rensselaer Polytechnic Institute, ECSE Department"
 date: 2019-10-05
 location: "Troy, NY"

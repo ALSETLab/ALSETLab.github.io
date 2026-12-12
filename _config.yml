@@ -3,33 +3,111 @@
 # This config file is meant for settings that affect your entire site, values
 # which you are expected to set up once and rarely need to edit after that.
 # For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+# `jekyll serve -l -H localhost`. If you change this file, please restart the
+# server process.
 
-# Site Settings
+# Basic Site Settings
 locale                   : "en-US"
+site_theme               : "default" # Options: "default", "air", "sunrise", "mint", "dirt", "contrast"
 title                    : "ALSETLab Home"
 title_separator          : "-"
 name                     : &name "Luigi Vanfretti"
 description              : &description "Prof. Luigi Vanfretti's research group and lab. working on cyber-physical power system modeling and simulation, stability and control, and synchrophasor technology."
-url                      : https://ALSETLab.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://ALSETLab.github.io # base hostname & protocol
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "ALSETLAB/ALSETLab.github.io"
-teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
+repository               : "ALSETLab/ALSETLab.github.io"
+
+# Site Author - controls sidebar author content.
+# Blank fields hide the corresponding icon/link.
+author:
+  # Biographic information
+  avatar           : "rpiseal.svg"
+  name             : "ALSETLab"
+  pronouns         : # example: "she/her"
+  bio              : "Prof. Luigi Vanfretti's research group and lab. working on cyber-physical power system modeling and simulation, stability and control."
+  location         : "Troy, NY"
+  employer         : "RPI"
+  uri              : # URL
+  email            : "luigi.vanfretti@gmail.com"
+
+  # Academic websites
+  academia         : # URL
+  arxiv            : # URL
+  googlescholar    : "https://scholar.google.com/citations?user=_XI6Q6UAAAAJ&hl=en&oi=ao"
+  inspire-hep      : # URL
+  impactstory      : # URL
+  orcid            : "https://orcid.org/0000-0002-4125-1055"
+  semantic         : # URL
+  ssrn             : # URL
+  pubmed           : # URL
+  researchgate     : # URL
+  scopus           : "https://www.scopus.com/authid/detail.uri?authorId=23029592800"
+  zotero           : # URL
+
+  # Repositories and software development
+  bitbucket        : # Username
+  codepen          : # Username
+  dribbble         : # Username
+  github           : "lvanfretti"
+  kaggle           : # Username
+  stackoverflow    : "8391684/luigi-vanfretti"
+
+  # Social media
+  artstation       : # Username
+  bluesky          : # Bluesky username
+  facebook         : # Username
+  flickr           : # Username
+  foursquare       : # Username
+  goodreads        : # Username
+  google_plus      : # Username
+  keybase          : # Username
+  instagram        : # Username
+  lastfm           : # Username
+  linkedin         : "vanfretti"
+  mastodon         : # URL
+  medium           : # URL
+  pinterest        : # Username
+  soundcloud       : # Username
+  steam            : # Username
+  telegram         : # URL
+  tumblr           : # Username
+  twitter          : "lvanfretti"
+  vine             : # Username
+  weibo            : # Username
+  wikipedia        : # Username
+  xing             : # Username
+  youtube          : "lvanfretti"
+  zhihu            : # Username
+
+# Publication Category - headings for collection-driven publication pages
+publication_category:
+  books:
+    title: 'Books'
+  manuscripts:
+    title: 'Journal Articles'
+  conferences:
+    title: 'Conference Papers'
+
+# Site Settings
+teaser                   :  # filename of teaser fallback image in /images/
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
+future                   : true
+read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
+talkmap_link             : false      # change to true to add link to talkmap on talks page
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
   disqus:
     shortname            :
   discourse:
-    server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
+    server               : # e.g.: meta.discourse.org
   facebook:
     appid                :
     num_posts            : # 5 (default)
     colorscheme          : # "light" (default), "dark"
 staticman:
   allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : "gh-pages" # "master", "gh-pages"
+  branch                 : "master"
   commitMessage          : "New comment."
   filename               : comment-{@timestamp}
   format                 : "yml"
@@ -44,7 +122,9 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
+  hide                   : false     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
+
 
 # SEO Related
 google_site_verification :
@@ -52,14 +132,16 @@ bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :
 
+
 # Social Sharing
 twitter:
-  username               : &twitter
+  username               : &twitter "lvanfretti"
 facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : ALSETLab-1pager.png   # Social media default site image (lives in /images/)
+og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -69,48 +151,12 @@ social:
 
 
 # Analytics
+# Note: Universal Analytics (UA-*) stopped collecting data in 2023.
+# When you have a GA4 Measurement ID (G-...), switch provider to "google-analytics-4".
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  "google-universal" # false, "google", "google-universal", "google-analytics-4", "custom"
   google:
     tracking_id          :  "UA-9051787-3"
-
-
-# Site Author
-author:
-  name             : "ALSETLab"
-  avatar           : "rpiseal.svg" # filename of avatar image placed in /images/, e.g. "user.jpg"
-  bio              : "Prof. Luigi Vanfretti's research group and lab. working on cyber-physical power system modeling and simulation, stability and control."
-  location         : "Troy, NY"
-  employer         : "RPI"
-  googlescholar    : "https://scholar.google.com/citations?user=_XI6Q6UAAAAJ&hl=en&oi=ao"
-  email            : "luigi.vanfretti@gmail.com"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : "lvanfretti"
-  google_plus      :
-  keybase          :
-  instagram        :
-  lastfm           :
-  linkedin         : "vanfretti"
-  orcid            : "https://orcid.org/0000-0002-4125-1055"
-  pinterest        :
-  researcherid     : "http://www.researcherid.com/rid/B-8174-2017"
-  scopus           : "https://www.scopus.com/authid/detail.uri?authorId=23029592800"
-  soundcloud       :
-  stackoverflow    : "https://stackoverflow.com/users/8391684/luigi-vanfretti"
-  steam            :
-  tumblr           :
-  twitter          : "lvanfretti"
-  vine             :
-  weibo            :
-  xing             :
-  youtube          : "lvanfretti"
-  wikipedia        :
 
 
 # Reading Files
@@ -118,34 +164,40 @@ include:
   - .htaccess
   - _pages
   - files
+  - redirect
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
   - .bundle
+  - .github
   - .jekyll-assets-cache
   - .sass-cache
-  - assets/js/plugins
   - assets/js/_main.js
+  - assets/js/plugins
   - assets/js/vendor
-  - Capfile
   - CHANGELOG
+  - Capfile
   - config
+  - Dockerfile
   - Gemfile
   - Gruntfile.js
   - gulpfile.js
   - LICENSE
+  - local
   - log
   - node_modules
-  - package.json
+  - package.json*
   - Rakefile
   - README
   - tmp
+  - vendor
 keep_files:
   - .git
   - .svn
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
 
 # Conversion
 markdown: kramdown
@@ -154,18 +206,21 @@ lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
+
 # Markdown Processing
 kramdown:
   input: GFM
   hard_wrap: false
   auto_ids: true
+  header_links: true
   footnote_nr: 1
   entity_output: as_char
   toc_levels: 1..6
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
-# Collections
+
+# These settings control the types of collections used by the template
 collections:
   teaching:
     output: true
@@ -180,7 +235,8 @@ collections:
     output: true
     permalink: /:collection/:path/
 
-# Defaults
+
+# These settings control how pages and collections are included in the site
 defaults:
   # _posts
   - scope:
@@ -236,32 +292,36 @@ defaults:
       author_profile: true
       share: true
 
+
 # Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
 
 
 # Outputting
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/New_York # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/New_York # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
-gems:
+plugins:
+  - jekyll-feed
+  - jekyll-gist
   - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
   - jekyll-redirect-from
-# mimic GitHub Pages with --safe
+  - jemoji
+
+# Mimic GitHub Pages with --safe
 whitelist:
+  - jekyll-feed
+  - jekyll-gist
   - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
+  - jekyll-redirect-from
   - jemoji
 
 
@@ -269,12 +329,6 @@ whitelist:
 #  Type
 #  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
 #  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
   type: liquid
   path: /categories/
@@ -295,8 +349,9 @@ tag_archive:
 
 
 # HTML Compression
-# - http://jch.penibelst.de/
+# - https://jch.penibelst.de/
 compress_html:
   clippings: all
+  comments: ["<!-- ", " -->"]
   ignore:
     envs: development
