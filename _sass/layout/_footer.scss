@@ -4,7 +4,8 @@
 
 .page__footer {
   @include clearfix;
-  background-color: var(--global-footer-bg-color);
+  /* ALSETLab: blend with page instead of a sticky gray bar */
+  background-color: var(--global-bg-color);
   color: var(--global-text-color-light);
 
   float: left;
@@ -17,15 +18,15 @@
   /* keep footer in normal document flow so custom widgets do not overlap content */
   height: auto;
 
-  /* keep the footer on the bottom of the page */
-  position: fixed;
-  bottom: 0;
+  /* sit in page flow (not fixed) so it does not read as a floating banner */
+  position: relative;
+  bottom: auto;
 
   -webkit-animation: intro 0.3s both;
           animation: intro 0.3s both;
   -webkit-animation-delay: 0.45s;
           animation-delay: 0.45s;
-  border-top: 1px solid var(--global-dark-border-color);
+  border-top: 1px solid var(--global-border-color);
 
   footer {
     @include clearfix;
@@ -54,14 +55,6 @@
   .far,
   .fal {
     color: var(--global-text-color-light);
-  }
-}
-
-@media screen and (max-width: 768px) {
-  /* don't pin the footer on mobile devices */
-  .page__footer {
-    position: relative;
-    bottom: auto;
   }
 }
 
