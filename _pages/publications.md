@@ -642,7 +642,7 @@ author_profile: true
 
 * (CP137) F. Mahmood, H. Hooshyar, J. Lavenius, P. Lund, and **L. Vanfretti**, “Real-Time Reduced Steady State Model Synthesis of Active Distribution Networks using PMU Measurements,” 2017 IEEE Manchester PowerTech, Manchester, 2017. Journal Paper Accepted for Presentation, original manuscript, DOI: 10.1109/TPWRD.2016.2602302 Publisher’s Website: [here](https://doi.org/10.1109/PTC.2017.7980889) Author’s copy of journal paper: Author’s Copy: [here](https://ecse.rpi.edu/~vanfrl/documents/publications/journal/J033_pmu_ssms_t_equivalent.pdf) Single papers in other conferences (04):
 
-* (CP136) A. Haddadi, J. Mahseredjian, H. Hooshyar, C. Dufour and **L. Vanfretti**, “A First Step Towards the Implementation and Software-to-Software Validation of an Active Distribution Network Model,” International Conference on Power System Transients (IPST 2017), 26th-29th of June 2017, Seoul, Republic of Korea. Author’s Copy: [here](https://ecse.rpi.edu/~vanfrl/documents/publications/conference/2017/CP136_IPST_ADN_First_Steps_Paper.pdf) Link: [here](http://www.ipstconf.org/papers/Proc_IPST2017/17IPST087.pdf)
+* (CP136) A. Haddadi, J. Mahseredjian, H. Hooshyar, C. Dufour and **L. Vanfretti**, “A First Step Towards the Implementation and Software-to-Software Validation of an Active Distribution Network Model,” International Conference on Power System Transients (IPST 2017), 26th-29th of June 2017, Seoul, Republic of Korea. Author’s Copy: [here](https://ecse.rpi.edu/~vanfrl/documents/publications/conference/2017/CP136_IPST_ADN_First_Steps_Paper.pdf) [here](http://www.ipstconf.org/papers/Proc_IPST2017/17IPST087.pdf)
 
 * (CP135) M. A. Adib Murad and **L. Vanfretti**, “A Modelica VSC-HVDC Average Value Model Implementation and its Software-to-Software Validation using an EMT Power System Domain-Specific Simulator,” 12th International Modelica Conference, May 15-17, Prague, Czech Republic. Publisher’s Website: [here](https://ep.liu.se/en/conference-article.aspx?series=ecp&issue=132&Article_No=25) Author’s Copy: [here](https://ecse.rpi.edu/~vanfrl/documents/publications/conference/2017/CP135_IMC_HVDC_Modeling.pdf)
 
@@ -950,11 +950,11 @@ author_profile: true
 
 * (TF10) North American Synchrophasor Initiative, Distribution systems Task Team, “DisTT: Synchrophasor Monitoring for Distribution Systems -Technical Foundations and Applications”, 2018. Link: [here](https://www.naspi.org/node/688)
 
-* (TF9) Cigré WG C4.503, “Power system test cases for EMT-type simulation studies,” 2018. Report, on-line: [here](https://e-cigre.org/publication/736-power-system-test-cases-for-emt-type-simulation-studies) Link: [here](https://e-cigre.org/publication/ELT_300_1-power-system-test-cases-for-emt-type-simulation-studies)
+* (TF9) Cigré WG C4.503, “Power system test cases for EMT-type simulation studies,” 2018. Report, on-line: [here](https://e-cigre.org/publication/736-power-system-test-cases-for-emt-type-simulation-studies) [here](https://e-cigre.org/publication/ELT_300_1-power-system-test-cases-for-emt-type-simulation-studies)
 
-* (TF8) Cigré WG C4.34 “Application of phasor measurement units for monitoring power system dynamic performance,” 2017. Report and Technical Brochure, on-line: [here](https://e-cigre.org/publication/702-application-of-phasor-measurement-units-for-monitoring-power-system-dynamic-performance) Link: [here](https://e-cigre.org/publication/ELT_295_1-application-of-phasor-measurement-units-for-monitoring-power-system-dynamic-performance)
+* (TF8) Cigré WG C4.34 “Application of phasor measurement units for monitoring power system dynamic performance,” 2017. Report and Technical Brochure, on-line: [here](https://e-cigre.org/publication/702-application-of-phasor-measurement-units-for-monitoring-power-system-dynamic-performance) [here](https://e-cigre.org/publication/ELT_295_1-application-of-phasor-measurement-units-for-monitoring-power-system-dynamic-performance)
 
-* (TF7) Cigré WG B5-14, “Wide Area Protection and Control Technologies,” 2016. Report and Technical Brochure: [here](https://e-cigre.org/publication/664-wide-area-protection--control-technologies) Link: [here](https://e-cigre.org/publication/ELT_288_4-wide-area-protection-and-control-technologies) These include:
+* (TF7) Cigré WG B5-14, “Wide Area Protection and Control Technologies,” 2016. Report and Technical Brochure: [here](https://e-cigre.org/publication/664-wide-area-protection--control-technologies) [here](https://e-cigre.org/publication/ELT_288_4-wide-area-protection-and-control-technologies) These include:
 
 * (TF6) **L. Vanfretti**, “Estimation of Electromechanical Modes in Power Systems using Synchrophasor Measurements and Applications for Control of Inter-Area Oscillations,” A contribution to CIGRE WG B5-14 “Wide Area Protection and Control Technologies”. August 2013. DIVA: [here](http://kth.diva-portal.org/smash/record.jsf?searchId=2&pid=diva2:638863)
 
@@ -966,7 +966,7 @@ author_profile: true
 
 * (TF1) **L. Vanfretti** and J. H. Chow, “Identification of Dominant Inter-Area Modes in the Eastern Interconnection from PMU data of the FRCC 2008 Disturbance: an Eigensystem Realization Algorithm Illustration,” White Paper, submitted by invitation for a Special Publication of the Task Force on Modal Identification of Electromechanical Modes, IEEE PES Society, July, 2010. DIVA: [here](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-63375). Author’s Copy: [here](https://www.diva-portal.org/smash/get/diva2:482079/FULLTEXT01.pdf)
 
-* (TF0) Cigré WG C2.21, “Lessons Learnt from Recent Emergencies and Blackout Incidents,” 2015. Report and Technical Brochure: [here](https://www.e-cigre.org/publications/detail/elt-279-6-lessons-learnt-from-recent-emergencies-and-blackout-incidents.html) Link: [here](https://www.e-cigre.org/publications/detail/608-lessons-learnt-from-recent-emergencies-and-blackout-incidents.html)
+* (TF0) Cigré WG C2.21, “Lessons Learnt from Recent Emergencies and Blackout Incidents,” 2015. Report and Technical Brochure: [here](https://www.e-cigre.org/publications/detail/elt-279-6-lessons-learnt-from-recent-emergencies-and-blackout-incidents.html) [here](https://www.e-cigre.org/publications/detail/608-lessons-learnt-from-recent-emergencies-and-blackout-incidents.html)
 
 
 <!-- generated by publications-toolchain / pubsync; entries=417 revision=2026-12-12T17:35:33.389Z -->
