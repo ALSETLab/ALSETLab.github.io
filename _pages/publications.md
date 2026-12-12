@@ -24,7 +24,7 @@ author_profile: true
 
 3. C. Mishra, **L. Vanfretti**, B. Pudasaini, J. Delaree Jr., and K. D. Jones, “Optimally Setting RMS Energy Bands for Detecting Oscillations,” submitted for review to IEEE Power Engineering Letters, 2026. Pre-print: [here](https://www.researchgate.net/publication/415748071_Optimally_Setting_RMS_Energy_Bands_for_Detecting_Oscillations), Author’s copy: [here](https://sites.ecse.rpi.edu/~vanfrl/documents/publications/pre-prints/20261005-CM-LV-Optimal-setting-RMS-Energy-Bands-Oscillation-Detection.pdf)
 
-4. C. Mishra, **L. Vanfretti**, J. Delaree Jr., and K. D. Jones, “When AI Data Center Dynamics Shift: Spectral Changepoint Detection in Ambient PMU Data”, 2026. Pre-print: here, Author’s Copy: [here](https://sites.ecse.rpi.edu/~vanfrl/documents/publications/pre-prints/20261212-CM-LV-ai-data-center-dynamics-tracking-with-spectral-changepoint-2611.41852v1.pdf), Pre-print: [here](https://arxiv.org/abs/2611.41852)
+4. C. Mishra, **L. Vanfretti**, J. Delaree Jr., and K. D. Jones, “When AI Data Center Dynamics Shift: Spectral Changepoint Detection in Ambient PMU Data”, 2026. Author’s Copy: [here](https://sites.ecse.rpi.edu/~vanfrl/documents/publications/pre-prints/20261212-CM-LV-ai-data-center-dynamics-tracking-with-spectral-changepoint-2611.41852v1.pdf), Pre-print: [here](https://arxiv.org/abs/2611.41852)
 
 
 **In Preparation**
